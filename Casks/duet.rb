@@ -1,6 +1,6 @@
 cask "duet" do
-  version "0.1.6"
-  sha256 "9181ca06ce6e42adebc21f1986c4b8d8db8d286c72dcb5dfc8f99bef8d525bf3"
+  version "0.1.7"
+  sha256 "0df94c7b17b7b2e5f39a5b8d0223e80115f167c7817beb654521d19c28a13212"
 
   url "https://github.com/harsha509/duet-releases/releases/download/v#{version}/Duet-#{version}-arm64.dmg"
   name "Duet"
