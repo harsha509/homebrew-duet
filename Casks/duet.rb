@@ -1,10 +1,10 @@
 cask "duet" do
-  version "0.2.3"
-  sha256 "1863da0302ac539e233c55bf012d0a96d52d208692f5653d46d38497b1d06384"
+  version "0.3.0"
+  sha256 "4880fb160d05cf8556d2a001c76d65891a4dbf0d88efcfbc73311e2d696a69ab"
 
   url "https://github.com/harsha509/duet-releases/releases/download/v#{version}/Duet-#{version}-arm64.dmg"
   name "Duet"
-  desc "A code editor where one model writes and another reviews"
+  desc "A code editor where models write, review and research by experiment"
   homepage "https://github.com/harsha509/duet-releases"
 
   depends_on arch: :arm64
